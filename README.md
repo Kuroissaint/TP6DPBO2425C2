@@ -1,4 +1,4 @@
-# 🐦 Flappy Bird Java
+# 🐤 Flappy Bird Java
 
 ## Janji
 
